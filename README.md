@@ -47,7 +47,8 @@ Load them in your code using `process.env` or a library like `dotenv`.
 
 Here's a complete example to get you started. This deploys a simple Counter contract, interacts with it, and monitors events.
 
-```import {
+```
+import {
   createProviders,
   createWallet,
   sendNative,
@@ -162,6 +163,7 @@ stopWatching();
 
 Use this simple Counter contract for testing:
 
+```
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
 
@@ -169,14 +171,14 @@ contract Counter {
 uint256 public value;
 event Incremented(address indexed by, uint256 newValue);
 
-text
+
 function increment() external {
 value += 1;
 emit Incremented(msg.sender, value);
 }
 }
 
-text
+```
 
 Compile with Hardhat or Foundry to get ABI and bytecode.
 
