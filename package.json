@@ -1,6 +1,6 @@
 {
   "name": "@jasm7314/0g-devtools-sdk",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Minimal JS SDK for 0G (EVM): providers, wallet, deploy/read/write, events.",
   "type": "module",
   "main": "src/index.js",
