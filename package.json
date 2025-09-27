@@ -1,0 +1,42 @@
+{
+  "name": "@jasm7314/0g-devtools-sdk",
+  "version": "0.1.4",
+  "description": "Minimal JS SDK for 0G (EVM): providers, wallet, deploy/read/write, events.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "0G",
+    "EVM",
+    "ethers",
+    "sdk",
+    "events",
+    "deploy"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SurkhabSingh/0G-devtools.git",
+    "directory": "devtools/sdk"
+  },
+  "bugs": {
+    "url": "https://github.com/your-org/0g-devtools/issues"
+  },
+  "homepage": "https://github.com/your-org/0g-devtools/tree/main/packages/sdk#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "lint": "echo \"(add eslint if you want)\"",
+    "test": "node -e \"import('./src/index.js').then(()=>console.log('ok'))\"",
+    "prepublishOnly": "npm run test"
+  },
+  "dependencies": {
+    "ethers": "^6.13.2"
+  }
+}
